@@ -27,46 +27,46 @@ All **40 of 40 chapters are complete**. Every chapter includes beginner-friendly
 
 | # | Chapter | Status |
 |---|---|---|
-| 001 | [Introduction to OCR and Tesseract.js](chapters/001-introduction-to-ocr-and-tesseract-js.md) | Complete |
-| 002 | [How OCR works: images, text, and confidence](chapters/002-how-ocr-works-images-text-and-confidence.md) | Complete |
-| 003 | [What Tesseract.js is and when to use it](chapters/003-what-tesseract-js-is-and-when-to-use-it.md) | Complete |
-| 004 | [Prerequisites: JavaScript and project basics](chapters/004-prerequisites-javascript-and-project-basics.md) | Complete |
-| 005 | [Installation and project setup](chapters/005-installation-and-project-setup.md) | Complete |
-| 006 | [Your first OCR program](chapters/006-first-ocr-program.md) | Complete |
-| 007 | [Understanding workers and their lifecycle](chapters/007-understanding-workers-and-their-lifecycle.md) | Complete |
-| 008 | [The recognize API and its results](chapters/008-recognize-api-and-recognition-results.md) | Complete |
-| 009 | [Supported image inputs and file handling](chapters/009-supported-image-inputs-and-file-handling.md) | Complete |
-| 010 | [Language data and language codes](chapters/010-language-data-and-language-codes.md) | Complete |
-| 011 | [Recognizing multiple languages](chapters/011-recognizing-multiple-languages.md) | Complete |
-| 012 | [Progress, logging, and status events](chapters/012-progress-logging-and-status-events.md) | Complete |
-| 013 | [Error handling and recovery](chapters/013-error-handling-and-recovery.md) | Complete |
-| 014 | [Recognition options and page segmentation](chapters/014-recognition-options-and-page-segmentation.md) | Complete |
-| 015 | [Reading plain text and confidence scores](chapters/015-reading-plain-text-and-confidence-scores.md) | Complete |
-| 016 | [Structured output: words, lines, and blocks](chapters/016-structured-output-words-lines-and-blocks.md) | Complete |
-| 017 | [hOCR, TSV, and other output formats](chapters/017-hocr-tsv-and-other-output-formats.md) | Complete |
-| 018 | [Image preprocessing for better OCR](chapters/018-image-preprocessing-for-better-ocr.md) | Complete |
-| 019 | [Rotation, skew, and page layout](chapters/019-rotation-skew-and-page-layout.md) | Complete |
-| 020 | [Browser file upload and drag and drop](chapters/020-browser-file-upload-and-drag-and-drop.md) | Complete |
-| 021 | [Camera capture and live image workflows](chapters/021-camera-capture-and-live-image-workflows.md) | Complete |
-| 022 | [Using Tesseract.js in Node.js](chapters/022-using-tesseract-js-in-nodejs.md) | Complete |
-| 023 | [Using Tesseract.js in modern frontend frameworks](chapters/023-using-tesseract-js-in-modern-frontend-frameworks.md) | Complete |
-| 024 | [Workers, language data, and asset paths](chapters/024-workers-language-data-and-asset-paths.md) | Complete |
-| 025 | [Build tools, TypeScript, and module configuration](chapters/025-build-tools-typescript-and-module-configuration.md) | Complete |
-| 026 | [PDF-to-image workflows and PDF.js](chapters/026-pdf-to-image-workflows-and-pdfjs.md) | Complete |
-| 027 | [Performance, memory, and worker reuse](chapters/027-performance-memory-and-worker-reuse.md) | Complete |
-| 028 | [Queues, concurrency, and batch processing](chapters/028-queues-concurrency-and-batch-processing.md) | Complete |
-| 029 | [Caching and avoiding duplicate work](chapters/029-caching-and-avoiding-duplicate-work.md) | Complete |
-| 030 | [Accessibility, user feedback, and responsive UI](chapters/030-accessibility-user-feedback-and-responsive-ui.md) | Complete |
-| 031 | [Security, privacy, and untrusted files](chapters/031-security-privacy-and-untrusted-files.md) | Complete |
-| 032 | [Testing, mocking, and quality checks](chapters/032-testing-mocking-and-quality-checks.md) | Complete |
-| 033 | [Debugging common problems](chapters/033-debugging-common-problems.md) | Complete |
-| 034 | [Deployment and production readiness](chapters/034-deployment-and-production-readiness.md) | Complete |
-| 035 | [Build an image-to-text web app](chapters/035-building-an-image-to-text-web-app.md) | Complete |
-| 036 | [Build a batch document reader](chapters/036-building-a-batch-document-reader.md) | Complete |
-| 037 | [Capstone: document OCR workflow](chapters/037-capstone-document-ocr-workflow.md) | Complete |
-| 038 | [Best practices and design tradeoffs](chapters/038-best-practices-and-design-tradeoffs.md) | Complete |
-| 039 | [Glossary and API quick reference](chapters/039-glossary-and-api-quick-reference.md) | Complete |
-| 040 | [Further learning and official resources](chapters/040-further-learning-and-official-resources.md) | Complete |
+| 001 | [Introduction to OCR and Tesseract.js](notes/001-introduction-to-ocr-and-tesseract-js.md) | Complete |
+| 002 | [How OCR works: images, text, and confidence](notes/002-how-ocr-works-images-text-and-confidence.md) | Complete |
+| 003 | [What Tesseract.js is and when to use it](notes/003-what-tesseract-js-is-and-when-to-use-it.md) | Complete |
+| 004 | [Prerequisites: JavaScript and project basics](notes/004-prerequisites-javascript-and-project-basics.md) | Complete |
+| 005 | [Installation and project setup](notes/005-installation-and-project-setup.md) | Complete |
+| 006 | [Your first OCR program](notes/006-first-ocr-program.md) | Complete |
+| 007 | [Understanding workers and their lifecycle](notes/007-understanding-workers-and-their-lifecycle.md) | Complete |
+| 008 | [The recognize API and its results](notes/008-recognize-api-and-recognition-results.md) | Complete |
+| 009 | [Supported image inputs and file handling](notes/009-supported-image-inputs-and-file-handling.md) | Complete |
+| 010 | [Language data and language codes](notes/010-language-data-and-language-codes.md) | Complete |
+| 011 | [Recognizing multiple languages](notes/011-recognizing-multiple-languages.md) | Complete |
+| 012 | [Progress, logging, and status events](notes/012-progress-logging-and-status-events.md) | Complete |
+| 013 | [Error handling and recovery](notes/013-error-handling-and-recovery.md) | Complete |
+| 014 | [Recognition options and page segmentation](notes/014-recognition-options-and-page-segmentation.md) | Complete |
+| 015 | [Reading plain text and confidence scores](notes/015-reading-plain-text-and-confidence-scores.md) | Complete |
+| 016 | [Structured output: words, lines, and blocks](notes/016-structured-output-words-lines-and-blocks.md) | Complete |
+| 017 | [hOCR, TSV, and other output formats](notes/017-hocr-tsv-and-other-output-formats.md) | Complete |
+| 018 | [Image preprocessing for better OCR](notes/018-image-preprocessing-for-better-ocr.md) | Complete |
+| 019 | [Rotation, skew, and page layout](notes/019-rotation-skew-and-page-layout.md) | Complete |
+| 020 | [Browser file upload and drag and drop](notes/020-browser-file-upload-and-drag-and-drop.md) | Complete |
+| 021 | [Camera capture and live image workflows](notes/021-camera-capture-and-live-image-workflows.md) | Complete |
+| 022 | [Using Tesseract.js in Node.js](notes/022-using-tesseract-js-in-nodejs.md) | Complete |
+| 023 | [Using Tesseract.js in modern frontend frameworks](notes/023-using-tesseract-js-in-modern-frontend-frameworks.md) | Complete |
+| 024 | [Workers, language data, and asset paths](notes/024-workers-language-data-and-asset-paths.md) | Complete |
+| 025 | [Build tools, TypeScript, and module configuration](notes/025-build-tools-typescript-and-module-configuration.md) | Complete |
+| 026 | [PDF-to-image workflows and PDF.js](notes/026-pdf-to-image-workflows-and-pdfjs.md) | Complete |
+| 027 | [Performance, memory, and worker reuse](notes/027-performance-memory-and-worker-reuse.md) | Complete |
+| 028 | [Queues, concurrency, and batch processing](notes/028-queues-concurrency-and-batch-processing.md) | Complete |
+| 029 | [Caching and avoiding duplicate work](notes/029-caching-and-avoiding-duplicate-work.md) | Complete |
+| 030 | [Accessibility, user feedback, and responsive UI](notes/030-accessibility-user-feedback-and-responsive-ui.md) | Complete |
+| 031 | [Security, privacy, and untrusted files](notes/031-security-privacy-and-untrusted-files.md) | Complete |
+| 032 | [Testing, mocking, and quality checks](notes/032-testing-mocking-and-quality-checks.md) | Complete |
+| 033 | [Debugging common problems](notes/033-debugging-common-problems.md) | Complete |
+| 034 | [Deployment and production readiness](notes/034-deployment-and-production-readiness.md) | Complete |
+| 035 | [Build an image-to-text web app](notes/035-building-an-image-to-text-web-app.md) | Complete |
+| 036 | [Build a batch document reader](notes/036-building-a-batch-document-reader.md) | Complete |
+| 037 | [Capstone: document OCR workflow](notes/037-capstone-document-ocr-workflow.md) | Complete |
+| 038 | [Best practices and design tradeoffs](notes/038-best-practices-and-design-tradeoffs.md) | Complete |
+| 039 | [Glossary and API quick reference](notes/039-glossary-and-api-quick-reference.md) | Complete |
+| 040 | [Further learning and official resources](notes/040-further-learning-and-official-resources.md) | Complete |
 
 ## Setup at a glance
 
